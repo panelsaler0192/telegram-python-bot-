@@ -41,7 +41,7 @@ keep_alive()
 
 # --- Configurations & Environment Variables ---
 # GitHub pe deploy karte waqt token safe rakhne ke liye ENV variables ka use karein
-TOKEN = os.environ.get('BOT_TOKEN', '8813314068:AAHg7_Gz4O_tjnApLbDGE9Gclfu0tI9eyMY') 
+TOKEN = os.environ.get('BOT_TOKEN', '9008647657:AAEIuHJkGW_nPGNnMm69UUHtWxyX9neMAGw') 
 OWNER_ID = int(os.environ.get('OWNER_ID', '8634422271'))
 ADMIN_ID = int(os.environ.get('ADMIN_ID', '8634422271'))
 YOUR_USERNAME = os.environ.get('@Tom_modz_owner', '')
